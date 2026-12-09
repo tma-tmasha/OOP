@@ -1,0 +1,114 @@
+[
+  {
+    "rank": 1,
+    "team": "Динамо",
+    "games": 17,
+    "wins": 11,
+    "points": 36
+  },
+  {
+    "rank": 2,
+    "team": "Зенит",
+    "games": 17,
+    "wins": 11,
+    "points": 35
+  },
+  {
+    "rank": 3,
+    "team": "Краснодар",
+    "games": 17,
+    "wins": 8,
+    "points": 31
+  },
+  {
+    "rank": 4,
+    "team": "Спартак Москва",
+    "games": 17,
+    "wins": 9,
+    "points": 31
+  },
+  {
+    "rank": 5,
+    "team": "ЦСКА Москва",
+    "games": 17,
+    "wins": 7,
+    "points": 26
+  },
+  {
+    "rank": 6,
+    "team": "Балтика",
+    "games": 17,
+    "wins": 6,
+    "points": 24
+  },
+  {
+    "rank": 7,
+    "team": "Ростов",
+    "games": 17,
+    "wins": 6,
+    "points": 24
+  },
+  {
+    "rank": 8,
+    "team": "Рубин",
+    "games": 17,
+    "wins": 6,
+    "points": 24
+  },
+  {
+    "rank": 9,
+    "team": "Крылья Советов",
+    "games": 17,
+    "wins": 5,
+    "points": 22
+  },
+  {
+    "rank": 10,
+    "team": "Локомотив",
+    "games": 17,
+    "wins": 4,
+    "points": 18
+  },
+  {
+    "rank": 11,
+    "team": "Ахмат",
+    "games": 17,
+    "wins": 4,
+    "points": 18
+  },
+  {
+    "rank": 12,
+    "team": "Оренбург",
+    "games": 17,
+    "wins": 3,
+    "points": 18
+  },
+  {
+    "rank": 13,
+    "team": "Родина Москва",
+    "games": 17,
+    "wins": 5,
+    "points": 18
+  },
+  {
+    "rank": 14,
+    "team": "Динамо Махачкала",
+    "games": 17,
+    "wins": 5,
+    "points": 17
+  },
+  {
+    "rank": 15,
+    "team": "Акрон",
+    "games": 17,
+    "wins": 2,
+    "points": 13
+  },
+  {
+    "rank": 16,
+    "team": "Факел",
+    "games": 17,
+    "wins": 2,
+    "points": 11
+  }
+]
